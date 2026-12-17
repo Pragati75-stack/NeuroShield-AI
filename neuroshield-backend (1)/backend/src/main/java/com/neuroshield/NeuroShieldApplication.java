@@ -9,6 +9,7 @@ import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 public class NeuroShieldApplication {
 
     public static void main(String[] args) {
+
         SpringApplication.run(NeuroShieldApplication.class, args);
     }
 }

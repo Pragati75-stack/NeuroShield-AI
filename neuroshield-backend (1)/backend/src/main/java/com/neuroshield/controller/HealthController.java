@@ -11,6 +11,7 @@ public class HealthController {
 
     @GetMapping
     public HealthResponse health() {
+
         return new HealthResponse("NeuroShield AI", "UP", "Backend is running");
     }
 }
