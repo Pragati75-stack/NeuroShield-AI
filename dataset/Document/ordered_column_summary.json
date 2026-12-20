@@ -1,0 +1,231 @@
+[
+  {
+    "column": "imputed_age_value_collapsed_above_80",
+    "original_column": "Imputed_Age_value_collapsed_above_80",
+    "distinct_values": null
+  },
+  {
+    "column": "sex_of_respondent",
+    "original_column": "Sex_of_Respondent",
+    "distinct_values": [
+      "Female",
+      "Male"
+    ]
+  },
+  {
+    "column": "body_mass_index_bmi",
+    "original_column": "Body_Mass_Index_(BMI)",
+    "distinct_values": null
+  },
+  {
+    "column": "adults_who_have_been_told_they_have_high_blood_pressure_by_a_doctor_nurse_or_other_health_professional",
+    "original_column": "Adults_who_have_been_told_they_have_high_blood_pressure_by_a_doctor,_nurse,_or_other_health_professional",
+    "distinct_values": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "column": "ever_told_you_had_diabetes_if_yes_and_respondent_is_female_ask_was_this_only_when_you_were_pregnant_if_respondent_says_pre_diabetes_or_borderline_diabetes_use_response_code_4",
+    "original_column": "(Ever_told)_(you_had)_diabetes?_(If_Yes_-_and_respondent_is_female,_ask_Was_this_only_when_you_were_pregnant?_If_Respondent_says_pre-diabetes_or_borderline_diabetes,_use_response_code_4.)",
+    "distinct_values": [
+      "No",
+      "Yes",
+      "No, pre-diabetes or borderline diabetes",
+      "Yes, but female told only during pregnancy"
+    ]
+  },
+  {
+    "column": "have_you_smoked_at_least_100_cigarettes_in_your_entire_life_note_5_packs_100_cigarettes",
+    "original_column": "Have_you_smoked_at_least_100_cigarettes_in_your_entire_life?_[Note:_5_packs_=_100_cigarettes]",
+    "distinct_values": [
+      "No",
+      "Yes"
+    ]
+  },
+  {
+    "column": "four_level_smoker_status_everyday_smoker_someday_smoker_former_smoker_non_smoker",
+    "original_column": "Four-level_smoker_status:_Everyday_smoker,_Someday_smoker,_Former_smoker,_Non-smoker",
+    "distinct_values": [
+      "Never smoked",
+      "Former smoker",
+      "Current smoker"
+    ]
+  },
+  {
+    "column": "respondents_that_have_ever_reported_having_coronary_heart_disease_chd_or_myocardial_infarction_mi",
+    "original_column": "Respondents_that_have_ever_reported_having_coronary_heart_disease_(CHD)_or_myocardial_infarction_(MI)",
+    "distinct_values": [
+      "Did not report having MI or CHD",
+      "Reported having MI or CHD"
+    ]
+  },
+  {
+    "column": "ever_told_you_had_a_heart_attack_also_called_a_myocardial_infarction",
+    "original_column": "(Ever_told)_you_had_a_heart_attack,_also_called_a_myocardial_infarction?",
+    "distinct_values": [
+      "No",
+      "Yes"
+    ]
+  },
+  {
+    "column": "ever_told_you_had_angina_or_coronary_heart_disease",
+    "original_column": "(Ever_told)_(you_had)_angina_or_coronary_heart_disease?",
+    "distinct_values": [
+      "No",
+      "Yes"
+    ]
+  },
+  {
+    "column": "have_you_ever_been_told_by_a_doctor_nurse_or_other_health_professional_that_your_cholesterol_is_high",
+    "original_column": "Have_you_ever_been_told_by_a_doctor,_nurse_or_other_health_professional_that_your_cholesterol_is_high?",
+    "distinct_values": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "column": "are_you_currently_taking_medicine_prescribed_by_your_doctor_or_other_health_professional_for_your_cholesterol",
+    "original_column": "Are_you_currently_taking_medicine_prescribed_by_your_doctor_or_other_health_professional_for_your_cholesterol?",
+    "distinct_values": [
+      "No",
+      "Yes"
+    ]
+  },
+  {
+    "column": "not_including_kidney_stones_bladder_infection_or_incontinence_were_you_ever_told_you_had_kidney_disease",
+    "original_column": "Not_including_kidney_stones,_bladder_infection_or_incontinence,_were_you_ever_told_you_had_kidney_disease?",
+    "distinct_values": [
+      "No",
+      "Yes",
+      "Don't know / Not sure"
+    ]
+  },
+  {
+    "column": "has_a_doctor_or_other_health_professional_ever_told_you_that_you_had_prediabetes_or_borderline_diabetes_if_yes_and_respondent_is_female_ask_was_this_only_when_you_were_pregnant",
+    "original_column": "Has_a_doctor_or_other_health_professional_ever_told_you_that_you_had_prediabetes_or_borderline_diabetes?_(If_Yes_-_and_respondent_is_female,_ask:_'Was_this_only_when_you_were_pregnant?')",
+    "distinct_values": [
+      "No",
+      "Yes",
+      "Yes, during pregnancy"
+    ]
+  },
+  {
+    "column": "during_the_past_month_other_than_your_regular_job_did_you_participate_in_any_physical_activities_or_exercises_such_as_running_calisthenics_golf_gardening_or_walking_for_exercise",
+    "original_column": "During_the_past_month,_other_than_your_regular_job,_did_you_participate_in_any_physical_activities_or_exercises_such_as_running,_calisthenics,_golf,_gardening,_or_walking_for_exercise?",
+    "distinct_values": [
+      "Yes",
+      "No"
+    ]
+  },
+  {
+    "column": "adults_who_reported_doing_physical_activity_or_exercise_during_the_past_30_days_other_than_their_regular_job",
+    "original_column": "Adults_who_reported_doing_physical_activity_or_exercise_during_the_past_30_days_other_than_their_regular_job",
+    "distinct_values": [
+      "Had physical activity or exercise",
+      "No physical activity or exercise in last 30 days"
+    ]
+  },
+  {
+    "column": "physical_activity_index",
+    "original_column": "Physical_Activity_Index",
+    "distinct_values": [
+      "Meet Aerobic Recommendations",
+      "Did Not Meet Aerobic Recommendations"
+    ]
+  },
+  {
+    "column": "minutes_of_physical_activity_per_week_for_first_activity",
+    "original_column": "Minutes_of_Physical_Activity_per_week_for_First_Activity",
+    "distinct_values": null
+  },
+  {
+    "column": "adults_that_participated_in_greater_than_300_minutes_or_vigorous_equivalent_minutes_of_physical_activity_per_week_2_levels",
+    "original_column": "Adults_that_participated_in_greater_than_300_minutes_(or_vigorous_equivalent_minutes)_of_physical_activity_per_week_(2-levels).",
+    "distinct_values": [
+      "301+ minutes (or vigorous equivalent minutes) of physical activity",
+      "0-300 minutes (or vigorous equivalent minutes) of physical activity"
+    ]
+  },
+  {
+    "column": "would_you_say_that_in_general_your_health_is",
+    "original_column": "Would_you_say_that_in_general_your_health_is:",
+    "distinct_values": [
+      "Very good",
+      "Good",
+      "Fair",
+      "Poor",
+      "Excellent"
+    ]
+  },
+  {
+    "column": "now_thinking_about_your_physical_health_which_includes_physical_illness_and_injury_for_how_many_days_during_the_past_30_days_was_your_physical_health_not_good",
+    "original_column": "Now_thinking_about_your_physical_health,_which_includes_physical_illness_and_injury,_for_how_many_days_during_the_past_30_days_was_your_physical_health_not_good?",
+    "distinct_values": null
+  },
+  {
+    "column": "now_thinking_about_your_mental_health_which_includes_stress_depression_and_problems_with_emotions_for_how_many_days_during_the_past_30_days_was_your_mental_health_not_good",
+    "original_column": "Now_thinking_about_your_mental_health,_which_includes_stress,_depression,_and_problems_with_emotions,_for_how_many_days_during_the_past_30_days_was_your_mental_health_not_good?",
+    "distinct_values": null
+  },
+  {
+    "column": "what_is_the_highest_grade_or_year_of_school_you_completed",
+    "original_column": "What_is_the_highest_grade_or_year_of_school_you_completed?",
+    "distinct_values": [
+      "College 4 years or more (College graduate)",
+      "College 1 year to 3 years (Some college or technical school)",
+      "Grades 9 through 11 (Some high school)",
+      "Grade 12 or GED (High school graduate)",
+      "Grades 1 through 8 (Elementary)",
+      "Never attended school or only kindergarten"
+    ]
+  },
+  {
+    "column": "is_your_annual_household_income_from_all_sources_if_respondent_refuses_at_any_income_level_code_refused",
+    "original_column": "Is_your_annual_household_income_from_all_sources:_(If_respondent_refuses_at_any_income_level,_code_Refused.)",
+    "distinct_values": [
+      "Less than $100,000 ($75,000 to < $100,000)",
+      "$200,000 or more",
+      "Less than $75,000 ($50,000 to < $75,000)",
+      "Less than $10,000",
+      "Less than $25,000 ($20,000 to < $25,000)",
+      "Less than $15,000 ($10,000 to < $15,000)",
+      "Less than $150,000 ($100,000 to < $150,000)",
+      "Less than $50,000 ($35,000 to < $50,000)",
+      "Less than $200,000 ($150,000 to < $200,000)",
+      "Less than $35,000 ($25,000 to < $35,000)",
+      "Less than $20,000 ($15,000 to < $20,000)"
+    ]
+  },
+  {
+    "column": "are_you_currently",
+    "original_column": "Are_you_currently?",
+    "distinct_values": [
+      "Retired",
+      "Employed for wages",
+      "Out of work for less than 1 year",
+      "Unable to work",
+      "Self-employed",
+      "Out of work for 1 year or more",
+      "A homemaker",
+      "A student"
+    ]
+  },
+  {
+    "column": "are_you_marital_status",
+    "original_column": "Are_you:_(marital_status)",
+    "distinct_values": [
+      "Divorced",
+      "Married",
+      "Never married",
+      "Separated",
+      "Widowed",
+      "A member of an unmarried couple"
+    ]
+  },
+  {
+    "column": "ever_told_you_had_a_stroke",
+    "original_column": "(Ever_told)_(you_had)_a_stroke.",
+    "distinct_values": null
+  }
+]
